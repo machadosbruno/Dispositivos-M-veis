@@ -1,0 +1,908 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "exercicio2",
+            "cwd": "aula_02_09_2026\\exercicio2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "exercicio2 (profile mode)",
+            "cwd": "aula_02_09_2026\\exercicio2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "exercicio2 (release mode)",
+            "cwd": "aula_02_09_2026\\exercicio2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_application_2",
+            "cwd": "aula_02_09_2026\\flutter_application_2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_2 (profile mode)",
+            "cwd": "aula_02_09_2026\\flutter_application_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_2 (release mode)",
+            "cwd": "aula_02_09_2026\\flutter_application_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "tabuada",
+            "cwd": "aula_02_09_2026\\tabuada",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "tabuada (profile mode)",
+            "cwd": "aula_02_09_2026\\tabuada",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "tabuada (release mode)",
+            "cwd": "aula_02_09_2026\\tabuada",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_application_1",
+            "cwd": "aula_04-11-2026\\flutter_application_1",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_1 (profile mode)",
+            "cwd": "aula_04-11-2026\\flutter_application_1",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_1 (release mode)",
+            "cwd": "aula_04-11-2026\\flutter_application_1",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "fotos",
+            "cwd": "aula_04-11-2026\\fotos",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "fotos (profile mode)",
+            "cwd": "aula_04-11-2026\\fotos",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "fotos (release mode)",
+            "cwd": "aula_04-11-2026\\fotos",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "fotos_galeria",
+            "cwd": "aula_04-11-2026\\fotos_galeria",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "fotos_galeria (profile mode)",
+            "cwd": "aula_04-11-2026\\fotos_galeria",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "fotos_galeria (release mode)",
+            "cwd": "aula_04-11-2026\\fotos_galeria",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "fotos_textos",
+            "cwd": "aula_04-11-2026\\fotos_textos",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "fotos_textos (profile mode)",
+            "cwd": "aula_04-11-2026\\fotos_textos",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "fotos_textos (release mode)",
+            "cwd": "aula_04-11-2026\\fotos_textos",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "imagem",
+            "cwd": "aula_05_08_2026\\imagem",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "imagem (profile mode)",
+            "cwd": "aula_05_08_2026\\imagem",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "imagem (release mode)",
+            "cwd": "aula_05_08_2026\\imagem",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "imagem_2",
+            "cwd": "aula_05_08_2026\\imagem_2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "imagem_2 (profile mode)",
+            "cwd": "aula_05_08_2026\\imagem_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "imagem_2 (release mode)",
+            "cwd": "aula_05_08_2026\\imagem_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "teste",
+            "cwd": "aula_05_08_2026\\teste",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "teste (profile mode)",
+            "cwd": "aula_05_08_2026\\teste",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "teste (release mode)",
+            "cwd": "aula_05_08_2026\\teste",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "cep",
+            "cwd": "aula_07-10-2026\\cep",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "cep (profile mode)",
+            "cwd": "aula_07-10-2026\\cep",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "cep (release mode)",
+            "cwd": "aula_07-10-2026\\cep",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "editor_md",
+            "cwd": "aula_07-10-2026\\editor_md",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "editor_md (profile mode)",
+            "cwd": "aula_07-10-2026\\editor_md",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "editor_md (release mode)",
+            "cwd": "aula_07-10-2026\\editor_md",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "nome_e_tema",
+            "cwd": "aula_07-10-2026\\nome_e_tema",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "nome_e_tema (profile mode)",
+            "cwd": "aula_07-10-2026\\nome_e_tema",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "nome_e_tema (release mode)",
+            "cwd": "aula_07-10-2026\\nome_e_tema",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "preferences",
+            "cwd": "aula_07-10-2026\\preferences",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "preferences (profile mode)",
+            "cwd": "aula_07-10-2026\\preferences",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "preferences (release mode)",
+            "cwd": "aula_07-10-2026\\preferences",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "preferences_com_busca",
+            "cwd": "aula_07-10-2026\\preferences_com_busca",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "preferences_com_busca (profile mode)",
+            "cwd": "aula_07-10-2026\\preferences_com_busca",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "preferences_com_busca (release mode)",
+            "cwd": "aula_07-10-2026\\preferences_com_busca",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "prefrences_azul",
+            "cwd": "aula_07-10-2026\\prefrences_azul",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "prefrences_azul (profile mode)",
+            "cwd": "aula_07-10-2026\\prefrences_azul",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "prefrences_azul (release mode)",
+            "cwd": "aula_07-10-2026\\prefrences_azul",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "prefrences_com_busca_e_apagar",
+            "cwd": "aula_07-10-2026\\prefrences_com_busca_e_apagar",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "prefrences_com_busca_e_apagar (profile mode)",
+            "cwd": "aula_07-10-2026\\prefrences_com_busca_e_apagar",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "prefrences_com_busca_e_apagar (release mode)",
+            "cwd": "aula_07-10-2026\\prefrences_com_busca_e_apagar",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_application_2",
+            "cwd": "aula_09_09_2026\\flutter_application_2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_2 (profile mode)",
+            "cwd": "aula_09_09_2026\\flutter_application_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_2 (release mode)",
+            "cwd": "aula_09_09_2026\\flutter_application_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "flutter_application_3",
+            "cwd": "aula_09_09_2026\\flutter_application_3",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_application_3 (profile mode)",
+            "cwd": "aula_09_09_2026\\flutter_application_3",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_application_3 (release mode)",
+            "cwd": "aula_09_09_2026\\flutter_application_3",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "imagens_wikipedia",
+            "cwd": "aula_09_09_2026\\imagens_wikipedia",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "imagens_wikipedia (profile mode)",
+            "cwd": "aula_09_09_2026\\imagens_wikipedia",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "imagens_wikipedia (release mode)",
+            "cwd": "aula_09_09_2026\\imagens_wikipedia",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "tabuada_icone",
+            "cwd": "aula_09_09_2026\\tabuada_icone",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "tabuada_icone (profile mode)",
+            "cwd": "aula_09_09_2026\\tabuada_icone",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "tabuada_icone (release mode)",
+            "cwd": "aula_09_09_2026\\tabuada_icone",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "fotos_textos",
+            "cwd": "aula_11-11-2026\\fotos_textos",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "fotos_textos (profile mode)",
+            "cwd": "aula_11-11-2026\\fotos_textos",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "fotos_textos (release mode)",
+            "cwd": "aula_11-11-2026\\fotos_textos",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "botao",
+            "cwd": "aula_12_08_2026\\botao",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "botao (profile mode)",
+            "cwd": "aula_12_08_2026\\botao",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "botao (release mode)",
+            "cwd": "aula_12_08_2026\\botao",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "botoes",
+            "cwd": "aula_12_08_2026\\botoes",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "botoes (profile mode)",
+            "cwd": "aula_12_08_2026\\botoes",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "botoes (release mode)",
+            "cwd": "aula_12_08_2026\\botoes",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "imagem_2",
+            "cwd": "aula_12_08_2026\\imagem_2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "imagem_2 (profile mode)",
+            "cwd": "aula_12_08_2026\\imagem_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "imagem_2 (release mode)",
+            "cwd": "aula_12_08_2026\\imagem_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "banco",
+            "cwd": "aula_14_10_2026\\banco",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "banco (profile mode)",
+            "cwd": "aula_14_10_2026\\banco",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "banco (release mode)",
+            "cwd": "aula_14_10_2026\\banco",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "caes",
+            "cwd": "aula_14_10_2026\\caes",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "caes (profile mode)",
+            "cwd": "aula_14_10_2026\\caes",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "caes (release mode)",
+            "cwd": "aula_14_10_2026\\caes",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "caes_com_janelas",
+            "cwd": "aula_14_10_2026\\caes_com_janelas",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "caes_com_janelas (profile mode)",
+            "cwd": "aula_14_10_2026\\caes_com_janelas",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "caes_com_janelas (release mode)",
+            "cwd": "aula_14_10_2026\\caes_com_janelas",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "idade",
+            "cwd": "aula_14_10_2026\\idade",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "idade (profile mode)",
+            "cwd": "aula_14_10_2026\\idade",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "idade (release mode)",
+            "cwd": "aula_14_10_2026\\idade",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "botao",
+            "cwd": "aula_19_08_2026\\botao",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "botao (profile mode)",
+            "cwd": "aula_19_08_2026\\botao",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "botao (release mode)",
+            "cwd": "aula_19_08_2026\\botao",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "botoes",
+            "cwd": "aula_19_08_2026\\botoes",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "botoes (profile mode)",
+            "cwd": "aula_19_08_2026\\botoes",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "botoes (release mode)",
+            "cwd": "aula_19_08_2026\\botoes",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "imagem_2",
+            "cwd": "aula_19_08_2026\\imagem_2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "imagem_2 (profile mode)",
+            "cwd": "aula_19_08_2026\\imagem_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "imagem_2 (release mode)",
+            "cwd": "aula_19_08_2026\\imagem_2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "tabuada",
+            "cwd": "aula_19_08_2026\\tabuada",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "tabuada (profile mode)",
+            "cwd": "aula_19_08_2026\\tabuada",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "tabuada (release mode)",
+            "cwd": "aula_19_08_2026\\tabuada",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "gesture_detector",
+            "cwd": "aula_23-09-2026\\gesture_detector",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "gesture_detector (profile mode)",
+            "cwd": "aula_23-09-2026\\gesture_detector",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "gesture_detector (release mode)",
+            "cwd": "aula_23-09-2026\\gesture_detector",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "imagens",
+            "cwd": "aula_23-09-2026\\imagens",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "imagens (profile mode)",
+            "cwd": "aula_23-09-2026\\imagens",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "imagens (release mode)",
+            "cwd": "aula_23-09-2026\\imagens",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "operacao",
+            "cwd": "aula_23-09-2026\\operacao",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "operacao (profile mode)",
+            "cwd": "aula_23-09-2026\\operacao",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "operacao (release mode)",
+            "cwd": "aula_23-09-2026\\operacao",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "remove",
+            "cwd": "aula_23-09-2026\\remove",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "remove (profile mode)",
+            "cwd": "aula_23-09-2026\\remove",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "remove (release mode)",
+            "cwd": "aula_23-09-2026\\remove",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "soma_sub",
+            "cwd": "aula_23-09-2026\\soma_sub",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "soma_sub (profile mode)",
+            "cwd": "aula_23-09-2026\\soma_sub",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "soma_sub (release mode)",
+            "cwd": "aula_23-09-2026\\soma_sub",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "troca_tela",
+            "cwd": "aula_23-09-2026\\troca_tela",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "troca_tela (profile mode)",
+            "cwd": "aula_23-09-2026\\troca_tela",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "troca_tela (release mode)",
+            "cwd": "aula_23-09-2026\\troca_tela",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "multiplicacao_snack_bar",
+            "cwd": "aula_28-10-2026\\multiplicacao_snack_bar",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "multiplicacao_snack_bar (profile mode)",
+            "cwd": "aula_28-10-2026\\multiplicacao_snack_bar",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "multiplicacao_snack_bar (release mode)",
+            "cwd": "aula_28-10-2026\\multiplicacao_snack_bar",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "cep",
+            "cwd": "aula_30-09-2026\\cep",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "cep (profile mode)",
+            "cwd": "aula_30-09-2026\\cep",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "cep (release mode)",
+            "cwd": "aula_30-09-2026\\cep",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "fotos2",
+            "cwd": "aula_30-09-2026\\fotos2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "fotos2 (profile mode)",
+            "cwd": "aula_30-09-2026\\fotos2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "fotos2 (release mode)",
+            "cwd": "aula_30-09-2026\\fotos2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "produtos",
+            "cwd": "aula_30-09-2026\\produtos",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "produtos (profile mode)",
+            "cwd": "aula_30-09-2026\\produtos",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "produtos (release mode)",
+            "cwd": "aula_30-09-2026\\produtos",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "app",
+            "cwd": "aulas_pendentes\\aula16\\app",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "app (profile mode)",
+            "cwd": "aulas_pendentes\\aula16\\app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "app (release mode)",
+            "cwd": "aulas_pendentes\\aula16\\app",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "cep_preferences",
+            "cwd": "aula_07-10-2026\\prefrences_com_busca_e_apagar\\cep_preferences",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "cep_preferences (profile mode)",
+            "cwd": "aula_07-10-2026\\prefrences_com_busca_e_apagar\\cep_preferences",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "cep_preferences (release mode)",
+            "cwd": "aula_07-10-2026\\prefrences_com_busca_e_apagar\\cep_preferences",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
